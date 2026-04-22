@@ -1,3 +1,15 @@
+:global(:root) {
+  --color-neutral-0: #0d0d14;
+  --color-neutral-5: #12121e;
+  --color-neutral-10: #1c1c2e;
+  --color-neutral-20: #252538;
+  --color-neutral-400: #7878a0;
+  --color-neutral-500: #9090b0;
+  --color-neutral-800: #d0d0e8;
+  --color-neutral-900: #e8e8f8;
+  --color-neutral-1000: #ffffff;
+}
+
 :global(body) {
   margin: 0;
   background: var(--color-neutral-5);
