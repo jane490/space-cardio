@@ -21,7 +21,7 @@ export function PlanetRow({ status }: PlanetRowProps) {
       <div className={styles.info}>
         <p className={`${styles.name} ${statusType === 'locked' ? styles.locked : ''}`}>
           {planet.name}
-          <span style={{ fontWeight: 400, color: 'var(--color-neutral-400)', marginLeft: 6, fontSize: '0.8em' }}>
+          <span className={styles.nameEn}>
             {planet.nameEn}
           </span>
         </p>

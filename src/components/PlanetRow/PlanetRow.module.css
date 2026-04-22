@@ -36,6 +36,13 @@
   color: var(--color-neutral-400);
 }
 
+.nameEn {
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-regular);
+  color: var(--color-neutral-400);
+  margin-left: 6px;
+}
+
 .subtext {
   font-size: var(--font-size-xs);
   color: var(--color-neutral-400);
