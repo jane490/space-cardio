@@ -25,6 +25,7 @@ export function calcPlanetStatuses(totalKm: number): PlanetStatus[] {
         planet,
         laps,
         status: 'current' as const,
+        // Cap at 99 to prevent showing 100% while badge still reads "현재 도전 중"
         progressPercent: Math.min(99, Math.round(laps * 100)),
         remainingKm: planet.circumference - km,
       }
