@@ -6,7 +6,9 @@
   -webkit-font-smoothing: antialiased;
 }
 
-:global(*, *::before, *::after) {
+:global(*),
+:global(*::before),
+:global(*::after) {
   box-sizing: border-box;
 }
 
