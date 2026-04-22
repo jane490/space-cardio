@@ -13,10 +13,11 @@ export const PLANETS: Planet[] = [
 ]
 
 export function calcPlanetStatuses(totalKm: number): PlanetStatus[] {
+  const km = Math.max(0, totalKm)
   let foundCurrent = false
 
   return PLANETS.map(planet => {
-    const laps = totalKm / planet.circumference
+    const laps = km / planet.circumference
 
     if (!foundCurrent && laps < 1.0) {
       foundCurrent = true
@@ -24,8 +25,8 @@ export function calcPlanetStatuses(totalKm: number): PlanetStatus[] {
         planet,
         laps,
         status: 'current' as const,
-        progressPercent: Math.round(laps * 100),
-        remainingKm: planet.circumference - totalKm,
+        progressPercent: Math.min(99, Math.round(laps * 100)),
+        remainingKm: planet.circumference - km,
       }
     }
 

@@ -6,9 +6,12 @@ describe('PLANETS', () => {
     expect(PLANETS).toHaveLength(9)
   })
 
-  it('둘레 오름차순 정렬 (달이 첫 번째)', () => {
+  it('둘레 오름차순 정렬 (달이 첫 번째, 목성이 마지막)', () => {
     expect(PLANETS[0].id).toBe('moon')
     expect(PLANETS[8].id).toBe('jupiter')
+    for (let i = 1; i < PLANETS.length; i++) {
+      expect(PLANETS[i].circumference).toBeGreaterThan(PLANETS[i - 1].circumference)
+    }
   })
 
   it('모든 천체에 id, name, nameEn, circumference 존재', () => {
