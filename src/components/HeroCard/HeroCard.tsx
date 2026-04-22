@@ -1,4 +1,5 @@
 import type { PlanetStatus } from '../../types'
+import { PlanetHero } from '../PlanetHero/PlanetHero'
 import styles from './HeroCard.module.css'
 
 interface HeroCardProps {
@@ -11,6 +12,12 @@ export function HeroCard({ status }: HeroCardProps) {
   return (
     <div className={styles.card}>
       <div className={styles.badge}>현재 도전 중</div>
+      <div className={styles.planetRow}>
+        <div className={styles.walkerWrapper}>
+          <PlanetHero planetId={planet.id} />
+          <span className={styles.walker}>🚶</span>
+        </div>
+      </div>
       <h2 className={styles.planetName}>{planet.name}</h2>
       <p className={styles.planetNameEn}>{planet.nameEn}</p>
       <p className={styles.laps}>
