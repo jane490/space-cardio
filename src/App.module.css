@@ -1,0 +1,58 @@
+:global(body) {
+  margin: 0;
+  background: var(--color-neutral-5);
+  font-family: var(--font-sans);
+  color: var(--color-neutral-900);
+  -webkit-font-smoothing: antialiased;
+}
+
+:global(*, *::before, *::after) {
+  box-sizing: border-box;
+}
+
+:global(#root) {
+  max-width: 430px;
+  margin: 0 auto;
+  min-height: 100dvh;
+  background: var(--color-neutral-0);
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+
+.header {
+  padding: var(--spacing-6) var(--spacing-5) var(--spacing-4);
+  border-bottom: 1px solid var(--color-neutral-10);
+}
+
+.serviceName {
+  font-size: var(--font-size-sm);
+  color: var(--color-neutral-400);
+  font-weight: var(--font-weight-medium);
+  margin: 0 0 var(--spacing-1);
+}
+
+.totalKm {
+  font-size: var(--font-size-5xl);
+  font-weight: var(--font-weight-extrabold);
+  letter-spacing: var(--letter-spacing-tighter);
+  margin: 0;
+  line-height: 1.1;
+}
+
+.totalKmUnit {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-neutral-500);
+  margin-left: var(--spacing-1);
+}
+
+.noData {
+  padding: var(--spacing-8) var(--spacing-5);
+  text-align: center;
+  color: var(--color-neutral-400);
+  font-size: var(--font-size-lg);
+}
