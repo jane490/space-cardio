@@ -1,0 +1,12 @@
+.section {
+  padding: var(--spacing-4) 0 var(--spacing-8);
+}
+
+.sectionTitle {
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-neutral-400);
+  letter-spacing: 0.05em;
+  padding: var(--spacing-3) var(--spacing-5) var(--spacing-1);
+  margin: 0;
+}
