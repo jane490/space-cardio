@@ -14,11 +14,17 @@
   opacity: 0.4;
 }
 
-.icon {
-  font-size: 18px;
-  width: 24px;
-  text-align: center;
+.iconGroup {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
   flex-shrink: 0;
+}
+
+.icon {
+  font-size: 14px;
+  width: 18px;
+  text-align: center;
 }
 
 .info {

@@ -1,4 +1,5 @@
 import type { PlanetStatus } from '../../types'
+import { PlanetDot } from '../PlanetDot/PlanetDot'
 import styles from './PlanetRow.module.css'
 
 interface PlanetRowProps {
@@ -16,7 +17,10 @@ export function PlanetRow({ status }: PlanetRowProps) {
 
   return (
     <div className={`${styles.row} ${styles[statusType]}`}>
-      <span className={styles.icon}>{STATUS_ICON[statusType]}</span>
+      <div className={styles.iconGroup}>
+        <PlanetDot planetId={planet.id} />
+        <span className={styles.icon}>{STATUS_ICON[statusType]}</span>
+      </div>
 
       <div className={styles.info}>
         <p className={`${styles.name} ${statusType === 'locked' ? styles.locked : ''}`}>
