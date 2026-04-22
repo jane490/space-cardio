@@ -28,7 +28,7 @@ export function HeroCard({ status }: HeroCardProps) {
         <div className={styles.trackLabel}>
           <span>0</span>
           <span>{progressPercent}%</span>
-          <span>1바퀴 ({planet.circumference.toLocaleString('ko-KR')}km)</span>
+          <span>{planet.circumference.toLocaleString('ko-KR')}km</span>
         </div>
         <div className={styles.track}>
           <div
