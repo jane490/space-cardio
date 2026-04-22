@@ -1,0 +1,87 @@
+.card {
+  padding: var(--spacing-6) var(--spacing-5);
+  background: var(--color-neutral-0);
+  border-bottom: 1px solid var(--color-neutral-10);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-1);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-neutral-0);
+  background: var(--color-neutral-1000);
+  padding: 2px var(--spacing-2);
+  border-radius: 100px;
+  margin-bottom: var(--spacing-3);
+  letter-spacing: 0.02em;
+}
+
+.planetName {
+  font-size: var(--font-size-7xl);
+  font-weight: var(--font-weight-extrabold);
+  letter-spacing: var(--letter-spacing-tighter);
+  line-height: 1;
+  margin: 0 0 var(--spacing-1);
+}
+
+.planetNameEn {
+  font-size: var(--font-size-lg);
+  color: var(--color-neutral-400);
+  font-weight: var(--font-weight-medium);
+  margin: 0 0 var(--spacing-5);
+}
+
+.laps {
+  font-size: var(--font-size-9xl);
+  font-weight: var(--font-weight-extrabold);
+  letter-spacing: var(--letter-spacing-tighter);
+  line-height: 1;
+  margin: 0 0 var(--spacing-1);
+}
+
+.lapsUnit {
+  font-size: var(--font-size-4xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-neutral-500);
+  margin-left: var(--spacing-1);
+}
+
+.trackWrapper {
+  margin: var(--spacing-4) 0 var(--spacing-3);
+}
+
+.trackLabel {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--font-size-xs);
+  color: var(--color-neutral-400);
+  margin-bottom: var(--spacing-2);
+}
+
+.track {
+  height: 10px;
+  background: var(--color-neutral-20);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  background: var(--color-neutral-1000);
+  border-radius: 5px;
+  transition: width 0.5s ease;
+  min-width: 2px;
+}
+
+.remaining {
+  font-size: var(--font-size-md);
+  color: var(--color-neutral-500);
+  margin: 0;
+}
+
+.remainingKm {
+  font-weight: var(--font-weight-bold);
+  color: var(--color-neutral-800);
+}
