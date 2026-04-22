@@ -112,7 +112,7 @@ function UranusSvg() {
 
 function SaturnSvg() {
   return (
-    <svg viewBox="0 0 100 80" className={styles.svg} style={{ width: 100, height: 80 }}>
+    <svg viewBox="0 0 100 80" className={styles.svg}>
       <defs>
         <radialGradient id="saturn-g" cx="35%" cy="35%">
           <stop offset="0%" stopColor="#e0c060" />
